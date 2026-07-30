@@ -1,0 +1,17 @@
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.8
+seaborn>=0.13
+scikit-learn>=1.4
+scipy>=1.12
+streamlit>=1.35
+plotly>=5.20
+openpyxl>=3.1
+jupyter>=1.0
+nbformat>=5.10
+nbclient>=0.10
+
+# Optional — only needed for the live "AI-generated recommendation" button
+# in the Streamlit app (Phase 12). The app works without it (falls back to
+# the built-in rules-based playbook).
+# anthropic>=0.40
